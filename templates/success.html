@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container text-center mt-5">
+    <h2 class="text-success">Payment Successful ✅</h2>
+    <p>Order: {{ order.razorpay_order_id|default:order.id }}</p>
+    <p>Amount: ₹{{ order.amount }}</p>
+    <a href="{% url 'shop:allProdCat' %}" class="btn btn-primary">Continue shopping</a>
+</div>
+{% endblock %}

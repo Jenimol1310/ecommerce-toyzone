@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block metadescription %}
+Contact page - Get in touch with ToyZone
+{% endblock %}
+
+{% block title %}
+Contact - ToyZone
+{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5 mb-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-primary">Contact Us</h2>
+        <p class="text-muted">We’d love to hear from you! Reach out anytime.</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Contact Information -->
+        <div class="col-lg-5">
+            <div class="card shadow p-4 border-0">
+                <h4 class="mb-4 text-secondary fw-bold">ToyZone Store</h4>
+
+                <p><i class="fa-solid fa-location-dot text-danger me-2"></i> Kottayam, Kerala, India</p>
+                <p><i class="fa-solid fa-phone text-success me-2"></i> +91 9876543210</p>
+                <p><i class="fa-solid fa-envelope text-primary me-2"></i> toyzone@gmail.com</p>
+                <p><i class="fa-solid fa-globe text-info me-2"></i> www.toyzone.com</p>
+
+                <p class="text-muted mt-3">
+                    Visit our store or contact us for product information and customer support.
+                </p>
+            </div>
+        </div>
+
+        <!-- Location Map -->
+        <div class="col-lg-7">
+            <div class="card shadow border-0">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1993.7372365266106!2d76.52043722996633!3d9.59241631909!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b062ba16c6b435f%3A0xbe2b02f68f8dd06e!2sKottayam%2C%20Kerala!5e0!3m2!1sen!2sin!4v1748683479487!5m2!1sen!2sin"
+                    width="100%" height="350" style="border:0;" allowfullscreen loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    h2.fw-bold {
+        font-size: 2.2rem;
+    }
+</style>
+
+{% endblock %}

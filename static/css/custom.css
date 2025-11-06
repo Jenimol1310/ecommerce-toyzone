@@ -1,0 +1,77 @@
+/* 🌈 Kids-Friendly Navbar Style */
+.navbar {
+    background: #ffca28 !important; /* Fun yellow */
+    border-bottom: 3px solid #ffa000;
+    padding: 8px 0;
+}
+
+/* Navbar links */
+.nav-link {
+    font-size: 15px;
+    font-weight: 600;
+    color: #5d4037 !important; /* Brown text */
+    padding: 10px 18px !important;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+    background-color: #ffe082 !important;
+    color: #d81b60 !important; /* Cute pink */
+}
+
+/* Active tab highlight */
+.nav-link.active,
+.nav-item .nav-link.active {
+    background: #ff6f61 !important; /* Coral bubble */
+    color: white !important;
+}
+
+/* Dropdown style */
+.dropdown-menu {
+    background: #fff7e6;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 5px 12px rgba(255, 111, 97, 0.25);
+}
+
+.dropdown-item {
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 15px;
+    color: #6d4c41 !important;
+}
+
+.dropdown-item:hover {
+    background: #ffecb3;
+    color: #c2185b !important;
+}
+
+/* Cart Icon Badge */
+.cart-badge {
+    background: #e53935;
+    color: #fff;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 50%;
+    position: relative;
+    top: -10px;
+    left: -8px;
+}
+
+/* Search box softer style */
+.form-control {
+    border-radius: 12px !important;
+}
+
+.btn-outline-success {
+    border-radius: 12px !important;
+    border: 2px solid #43a047 !important;
+    color: #43a047 !important;
+}
+
+.btn-outline-success:hover {
+    background: #43a047 !important;
+    color: white !important;
+}

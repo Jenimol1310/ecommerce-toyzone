@@ -1,0 +1,119 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<style>
+    body {
+        background: linear-gradient(135deg, #A8E6FF 0%, #FFC8DD 100%);
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .register-box {
+        max-width: 450px;
+        margin: 100px auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .register-box h3 {
+        color: #FF6F91;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    label {
+        font-weight: 600;
+        width: 100%;
+        margin-top: 10px;
+        text-align: left;
+        font-size: 15px;
+        color: #444;
+    }
+
+    input {
+        border-radius: 12px;
+        border: 2px solid #eee;
+        padding: 10px;
+        width: 100%;
+        margin-top: 5px;
+        transition: 0.3s;
+    }
+
+    input:focus {
+        border-color: #FF6F91;
+        box-shadow: 0 0 6px rgba(255, 111, 145, 0.4);
+        outline: none;
+    }
+
+    .btn-kids {
+        width: 100%;
+        background: #FF6F91;
+        border: none;
+        padding: 12px;
+        border-radius: 12px;
+        font-weight: 600;
+        color: #fff;
+        margin-top: 20px;
+        transition: 0.3s;
+    }
+
+    .btn-kids:hover {
+        background: #F94875;
+        transform: scale(1.04);
+    }
+
+    .cute-img {
+        width: 120px;
+        margin-bottom: 15px;
+    }
+</style>
+
+<div class="register-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/5063/5063917.png" class="cute-img" alt="Kids Avatar">
+    <h3>Create Your Account ✨</h3>
+
+    <form action="" method="post">
+        {% csrf_token %}
+
+        {% if form.errors %}
+        <div class="alert alert-danger mt-2">
+            <ul class="mb-0">
+                {% for field in form %}
+                    {% for error in field.errors %}
+                        <li>{{ error }}</li>
+                    {% endfor %}
+                {% endfor %}
+                {% for error in form.non_field_errors %}
+                    <li>{{ error }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
+        <label>Username</label>
+        <input type="text" name="username" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Password</label>
+        <input type="password" name="password1" required>
+
+        <label>Confirm Password</label>
+        <input type="password" name="password2" required>
+
+        <button type="submit" class="btn-kids">Register</button>
+    </form>
+
+    <p class="mt-3">
+        Already have an account?  
+        <a href="{% url 'accounts:login' %}" style="color:#FF6F91; font-weight:600;">Login</a>
+    </p>
+</div>
+
+{% endblock %}

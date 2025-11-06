@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %} Home {% endblock %}
+{% block metadescription %} this is the home page of the ecommerce website {% endblock %}
+{% block content %}
+<div class="container">
+    <div class="row">
+
+<div class="form-group"> 
+<div class="col-md-4">
+<form action="add/" method="post" class="mb-3 shadow">
+    {% csrf_token %}
+    <h1>this is the home page </h1>
+    Number 1:<input class="form-control" type="text" name="num1"><br>
+    Number 2:<input class="form-control" type="text" name="num2"><br>
+    <input type="submit" class="btn btn-success" >
+</form>
+</div>
+</div>
+</div>
+Result: {{ result }}
+</div>
+{% endblock %}
